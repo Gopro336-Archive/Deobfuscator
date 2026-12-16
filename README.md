@@ -1,3 +1,19 @@
+# Deobfuscator — Repository Archive
+
+Historical archive preserving `Deobfuscator` alongside its original upstream repository (`Diobf`).
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`v1`** (`gooses1337/Deobfuscator`). In this case, the original **`fork-base`** (`Diobf/Deobfuscator`) remains actively maintained, continues to receive updates upstream, and is newer than the archived `main` branch. Both the upstream snapshot at the time of archiving and the preserved fork are stored with their full, unaltered commit histories in the branches listed below.
+
+---
+
+## Repository Timeline
+
+* **Base — [`fork-base`](../../tree/fork-base)** · *Original Upstream Base (`Diobf` — Actively Updated & Newer Than `main`)*
+  │ Official upstream repository from which the fork originated (continues to receive active updates upstream and holds newer commits than `v1`/`main`).
+  │
+* **Version 1 — [`v1`](../../tree/v1)** · *Archived Fork (`gooses1337` — Current `main`)*
+  Preserved community fork with its full commit history, mirrored as the clean snapshot on `main`.
+
 <p align="center">
      <a href="https://discord.gg/keyDrkPJDa"><img src="https://discordapp.com/api/guilds/900083350314811432/widget.png?style=banner2"/></a>
 </p>
